@@ -55,7 +55,7 @@ def calc_score(guess, candidate):
     
     return in_place, in_code
 
-# model solution is close to how I originally visioned 
+# model solution is close to what I originally envisioned 
 # 1. find which numbers are in the original code, use "1234", "5678" scores
 #   if sum(answer) < 4, then 9 is in code
 # 2. find which positions are in code, if sum(answer) == sum(answer with 9), 9 is in that position
